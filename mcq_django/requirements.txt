@@ -1,0 +1,7 @@
+django
+djangorestframework
+python-docx
+PyPDF2
+google-generativeai
+reportlab
+python-dotenv

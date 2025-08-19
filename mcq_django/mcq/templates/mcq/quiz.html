@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><title>Take Quiz</title></head>
+<body>
+  <h1>Quiz</h1>
+  <form method="post">
+    {% csrf_token %}
+    {% for q in questions %}
+      <p><strong>{{ q.question_text }}</strong></p>
+      {% for choice in q.choices %}
+        <input type="radio" name="q{{ forloop.parentloop.counter }}" value="{{ choice }}"> {{ choice }}<br>
+      {% endfor %}
+    {% endfor %}
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
